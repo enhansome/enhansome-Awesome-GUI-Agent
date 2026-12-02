@@ -15,11 +15,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T11:08:00Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39620,
+            "stars": 39630,
             "topics": [
               "ai",
               "machine-learning",
@@ -40,11 +40,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T11:08:00Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39620,
+            "stars": 39630,
             "topics": [
               "ai",
               "machine-learning",
@@ -69,7 +69,7 @@
             "open_issues": 103,
             "owner": "Alibaba-NLP",
             "repo": "DeepResearch",
-            "stars": 20199,
+            "stars": 20202,
             "topics": [
               "agent",
               "alibaba",
@@ -97,10 +97,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-29T02:03:36Z",
-            "open_issues": 180,
+            "open_issues": 181,
             "owner": "xlang-ai",
             "repo": "OSWorld",
-            "stars": 3281,
+            "stars": 3282,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -136,7 +136,7 @@
             "open_issues": 107,
             "owner": "web-arena-x",
             "repo": "webarena",
-            "stars": 1651,
+            "stars": 1652,
             "topics": [
               "agent",
               "nlp"
@@ -156,8 +156,8 @@
             "id": 360111507,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T21:53:54Z",
-            "open_issues": 19,
+            "last_commit": "2026-12-01T23:53:46Z",
+            "open_issues": 25,
             "owner": "google-deepmind",
             "repo": "android_env",
             "stars": 1263,
@@ -202,7 +202,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-10T22:25:42Z",
-            "open_issues": 62,
+            "open_issues": 63,
             "owner": "google-research",
             "repo": "android_world",
             "stars": 1032,
@@ -226,7 +226,7 @@
             "open_issues": 43,
             "owner": "microsoft",
             "repo": "WindowsAgentArena",
-            "stars": 922,
+            "stars": 923,
             "topics": [
               "agentic",
               "ai",
@@ -362,7 +362,7 @@
             "open_issues": 2,
             "owner": "McGill-NLP",
             "repo": "weblinx",
-            "stars": 165,
+            "stars": 166,
             "topics": [
               "agent",
               "agents",
@@ -1000,11 +1000,11 @@
             "id": 870189331,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:07:22Z",
-            "open_issues": 87,
+            "last_commit": "2026-12-02T18:02:14Z",
+            "open_issues": 84,
             "owner": "simular-ai",
             "repo": "Agent-S",
-            "stars": 13090,
+            "stars": 13096,
             "topics": [
               "agent-computer-interface",
               "ai-agents",
@@ -1039,7 +1039,7 @@
             "open_issues": 100,
             "owner": "microsoft",
             "repo": "UFO",
-            "stars": 10250,
+            "stars": 10256,
             "topics": [
               "agent",
               "automation",
@@ -1067,7 +1067,7 @@
             "open_issues": 198,
             "owner": "X-PLUG",
             "repo": "MobileAgent",
-            "stars": 9420,
+            "stars": 9423,
             "topics": [
               "agent",
               "android",
@@ -1122,7 +1122,7 @@
             "open_issues": 57,
             "owner": "InternLM",
             "repo": "MindSearch",
-            "stars": 6948,
+            "stars": 6951,
             "topics": [
               "ai-search-engine",
               "gpt",
@@ -1154,7 +1154,7 @@
             "open_issues": 103,
             "owner": "TencentQQGYLab",
             "repo": "AppAgent",
-            "stars": 6927,
+            "stars": 6929,
             "topics": [
               "agent",
               "chatgpt",
@@ -1209,7 +1209,7 @@
             "open_issues": 16,
             "owner": "xlang-ai",
             "repo": "OpenAgents",
-            "stars": 4869,
+            "stars": 4870,
             "topics": [
               "agent",
               "assistant-chat-bots",
@@ -1282,7 +1282,7 @@
             "open_issues": 19,
             "owner": "showlab",
             "repo": "ShowUI",
-            "stars": 1933,
+            "stars": 1934,
             "topics": [
               "agent",
               "computer-use",
@@ -1309,7 +1309,7 @@
             "open_issues": 21,
             "owner": "OS-Copilot",
             "repo": "OS-Copilot",
-            "stars": 1801,
+            "stars": 1802,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1330,7 +1330,7 @@
             "open_issues": 0,
             "owner": "OpenBMB",
             "repo": "AgentCPM-GUI",
-            "stars": 1436,
+            "stars": 1438,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1512,7 +1512,7 @@
             "open_issues": 21,
             "owner": "niuzaisheng",
             "repo": "ScreenAgent",
-            "stars": 614,
+            "stars": 615,
             "topics": [
               "agent",
               "ai",
@@ -1538,7 +1538,7 @@
             "open_issues": 4,
             "owner": "njucckevin",
             "repo": "SeeClick",
-            "stars": 496,
+            "stars": 497,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1559,7 +1559,7 @@
             "open_issues": 4,
             "owner": "zorazrw",
             "repo": "agent-workflow-memory",
-            "stars": 488,
+            "stars": 489,
             "topics": [
               "agent",
               "generalization",
@@ -1584,7 +1584,7 @@
             "open_issues": 21,
             "owner": "OS-Copilot",
             "repo": "OS-Atlas",
-            "stars": 460,
+            "stars": 462,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1626,7 +1626,7 @@
             "open_issues": 5,
             "owner": "DigiRL-agent",
             "repo": "digirl",
-            "stars": 396,
+            "stars": 397,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1819,7 +1819,7 @@
             "open_issues": 3,
             "owner": "BraveGroup",
             "repo": "SheetCopilot",
-            "stars": 164,
+            "stars": 165,
             "topics": [
               "artificial-intelligence",
               "embodied-ai",
@@ -1947,7 +1947,7 @@
             "open_issues": 2,
             "owner": "InfiXAI",
             "repo": "InfiGUIAgent",
-            "stars": 74,
+            "stars": 73,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2113,7 +2113,7 @@
             "open_issues": 3,
             "owner": "OS-Agent-Survey",
             "repo": "OS-Agent-Survey",
-            "stars": 492,
+            "stars": 491,
             "topics": [
               "agent",
               "browser-agent",
@@ -2148,7 +2148,7 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-09-16T01:48:57Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "PhoneLLM",
             "repo": "Awesome-LLM-Powered-Phone-GUI-Agents",
             "stars": 186,
@@ -2174,11 +2174,11 @@
             "id": 614765452,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T11:39:15Z",
-            "open_issues": 831,
+            "last_commit": "2026-12-02T18:24:02Z",
+            "open_issues": 835,
             "owner": "Significant-Gravitas",
             "repo": "AutoGPT",
-            "stars": 188240,
+            "stars": 188252,
             "topics": [
               "agentic-ai",
               "agents",
@@ -2207,11 +2207,11 @@
             "id": 666299222,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T23:09:29Z",
-            "open_issues": 33,
+            "last_commit": "2026-12-02T14:17:31Z",
+            "open_issues": 32,
             "owner": "openinterpreter",
             "repo": "openinterpreter",
-            "stars": 69015,
+            "stars": 69018,
             "topics": [
               "acp",
               "coding-agent",
@@ -2240,7 +2240,7 @@
             "open_issues": 90,
             "owner": "wandb",
             "repo": "openui",
-            "stars": 22769,
+            "stars": 22783,
             "topics": [
               "ai",
               "generative-ai",
@@ -2266,7 +2266,7 @@
             "open_issues": 585,
             "owner": "asweigart",
             "repo": "pyautogui",
-            "stars": 12775,
+            "stars": 12777,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2287,7 +2287,7 @@
             "open_issues": 198,
             "owner": "X-PLUG",
             "repo": "MobileAgent",
-            "stars": 9420,
+            "stars": 9423,
             "topics": [
               "agent",
               "android",
@@ -2321,7 +2321,7 @@
             "open_issues": 38,
             "owner": "Upsonic",
             "repo": "Upsonic",
-            "stars": 7970,
+            "stars": 7971,
             "topics": [
               "agent",
               "agent-framework",
@@ -2358,7 +2358,7 @@
             "open_issues": 108,
             "owner": "lavague-ai",
             "repo": "LaVague",
-            "stars": 6401,
+            "stars": 6402,
             "topics": [
               "ai",
               "browser",
@@ -2386,7 +2386,7 @@
             "open_issues": 43,
             "owner": "nut-tree",
             "repo": "nut.js",
-            "stars": 2860,
+            "stars": 2859,
             "topics": [
               "automation",
               "desktop-automation",
@@ -2455,11 +2455,11 @@
             "id": 627024850,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:21:43Z",
-            "open_issues": 61,
+            "last_commit": "2026-12-02T05:05:14Z",
+            "open_issues": 54,
             "owner": "OpenAdaptAI",
             "repo": "OpenAdapt",
-            "stars": 1907,
+            "stars": 1910,
             "topics": [
               "agent-harness",
               "ai-agents",
@@ -2501,7 +2501,7 @@
             "open_issues": 0,
             "owner": "McGill-NLP",
             "repo": "webllama",
-            "stars": 1398,
+            "stars": 1399,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2794,10 +2794,10 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2026-11-26T01:21:23Z",
-            "open_issues": 2,
+            "open_issues": 4,
             "owner": "OSU-NLP-Group",
             "repo": "GUI-Agents-Paper-List",
-            "stars": 936,
+            "stars": 935,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2870,7 +2870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:04:32.126Z",
+    "last_updated": "2026-12-02T18:24:52.044Z",
     "original_repository_info": {
       "archived": false,
       "description": "💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents.",
@@ -2879,7 +2879,7 @@
       "language": null,
       "license": null,
       "last_commit": "2025-08-17T15:58:09Z",
-      "open_issues": 22,
+      "open_issues": 23,
       "owner": "showlab",
       "repo": "Awesome-GUI-Agent",
       "stars": 1223,
