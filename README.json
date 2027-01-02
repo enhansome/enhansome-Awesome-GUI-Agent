@@ -15,11 +15,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:08:00Z",
-            "open_issues": 2026,
+            "last_commit": "2026-12-31T22:00:05Z",
+            "open_issues": 2058,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39630,
+            "stars": 39986,
             "topics": [
               "ai",
               "machine-learning",
@@ -40,11 +40,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:08:00Z",
-            "open_issues": 2026,
+            "last_commit": "2026-12-31T22:00:05Z",
+            "open_issues": 2058,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39630,
+            "stars": 39986,
             "topics": [
               "ai",
               "machine-learning",
@@ -66,10 +66,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-27T13:12:11Z",
-            "open_issues": 103,
+            "open_issues": 109,
             "owner": "Alibaba-NLP",
             "repo": "DeepResearch",
-            "stars": 20202,
+            "stars": 20246,
             "topics": [
               "agent",
               "alibaba",
@@ -96,11 +96,11 @@
             "id": 705433049,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T02:03:36Z",
-            "open_issues": 181,
+            "last_commit": "2026-12-27T19:12:48Z",
+            "open_issues": 113,
             "owner": "xlang-ai",
             "repo": "OSWorld",
-            "stars": 3282,
+            "stars": 3351,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -133,10 +133,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-11-26T21:16:00Z",
-            "open_issues": 107,
+            "open_issues": 103,
             "owner": "web-arena-x",
             "repo": "webarena",
-            "stars": 1652,
+            "stars": 1658,
             "topics": [
               "agent",
               "nlp"
@@ -156,15 +156,36 @@
             "id": 360111507,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:53:46Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-31T16:23:19Z",
+            "open_issues": 29,
             "owner": "google-deepmind",
             "repo": "android_env",
-            "stars": 1263,
+            "stars": 1273,
             "topics": [
               "android",
               "reinforcement-learning"
             ]
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
+          "title": "AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents",
+          "description": "(Jun. 2024)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AndroidWorld is an environment and benchmark for autonomous agents",
+            "homepage": null,
+            "id": 800171422,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T09:14:47Z",
+            "open_issues": 70,
+            "owner": "google-research",
+            "repo": "android_world",
+            "stars": 1068,
+            "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
         },
@@ -184,28 +205,7 @@
             "open_issues": 12,
             "owner": "OSU-NLP-Group",
             "repo": "Mind2Web",
-            "stars": 1037,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
-          "title": "AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents",
-          "description": "(Jun. 2024)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "AndroidWorld is an environment and benchmark for autonomous agents",
-            "homepage": null,
-            "id": 800171422,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-11-10T22:25:42Z",
-            "open_issues": 63,
-            "owner": "google-research",
-            "repo": "android_world",
-            "stars": 1032,
+            "stars": 1041,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -223,10 +223,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-26T18:14:01Z",
-            "open_issues": 43,
+            "open_issues": 45,
             "owner": "microsoft",
             "repo": "WindowsAgentArena",
-            "stars": 923,
+            "stars": 935,
             "topics": [
               "agentic",
               "ai",
@@ -254,10 +254,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2024-09-06T04:00:38Z",
-            "open_issues": 19,
+            "open_issues": 21,
             "owner": "princeton-nlp",
             "repo": "WebShop",
-            "stars": 620,
+            "stars": 627,
             "topics": [
               "decision-making",
               "language",
@@ -285,11 +285,11 @@
             "id": 799215963,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-30T17:40:53Z",
+            "last_commit": "2026-12-21T10:08:55Z",
             "open_issues": 39,
             "owner": "camel-ai",
             "repo": "crab",
-            "stars": 435,
+            "stars": 439,
             "topics": [
               "gui-automation",
               "language-model-agent",
@@ -312,11 +312,11 @@
             "id": 905640838,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-06-17T14:27:31Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-27T08:05:15Z",
+            "open_issues": 7,
             "owner": "likaixin2000",
             "repo": "ScreenSpot-Pro-GUI-Grounding",
-            "stars": 398,
+            "stars": 396,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -392,7 +392,7 @@
             "open_issues": 10,
             "owner": "OpenGVLab",
             "repo": "GUI-Odyssey",
-            "stars": 162,
+            "stars": 163,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -444,34 +444,8 @@
             "open_issues": 0,
             "owner": "Berkeley-NLP",
             "repo": "Agent-Eval-Refine",
-            "stars": 149,
+            "stars": 148,
             "topics": []
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GUICourse: From General Vision Language Models to Versatile GUI Agents",
-          "description": "(Jun. 2024)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "GUICourse: From General Vision Langauge Models to Versatile GUI Agents",
-            "homepage": null,
-            "id": 811216288,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-03-01T10:40:29Z",
-            "open_issues": 17,
-            "owner": "RUCBM",
-            "repo": "GUICourse",
-            "stars": 144,
-            "topics": [
-              "agent",
-              "gui",
-              "guicourse",
-              "navigation"
-            ]
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
         },
@@ -491,12 +465,38 @@
             "open_issues": 7,
             "owner": "OS-Copilot",
             "repo": "ScienceBoard",
-            "stars": 142,
+            "stars": 145,
             "topics": [
               "agents",
               "computer-use-agent",
               "computer-using-agent",
               "science"
+            ]
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GUICourse: From General Vision Language Models to Versatile GUI Agents",
+          "description": "(Jun. 2024)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "GUICourse: From General Vision Langauge Models to Versatile GUI Agents",
+            "homepage": null,
+            "id": 811216288,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-03-01T10:40:29Z",
+            "open_issues": 17,
+            "owner": "RUCBM",
+            "repo": "GUICourse",
+            "stars": 143,
+            "topics": [
+              "agent",
+              "gui",
+              "guicourse",
+              "navigation"
             ]
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -517,7 +517,7 @@
             "open_issues": 3,
             "owner": "showlab",
             "repo": "WorldGUI",
-            "stars": 128,
+            "stars": 129,
             "topics": [
               "agents",
               "gui-agent",
@@ -642,6 +642,27 @@
         },
         {
           "node_type": "item",
+          "title": "MMInA: Benchmarking Multihop Multimodal Internet Agents",
+          "description": "(Apr. 2024)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[ACL2025 Findings] Benchmarking Multihop Multimodal Internet Agents",
+            "homepage": "https://arxiv.org/abs/2404.09992",
+            "id": 787462779,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2025-02-27T14:15:54Z",
+            "open_issues": 1,
+            "owner": "shulin16",
+            "repo": "MMInA",
+            "stars": 56,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
           "title": "VideoGUI: A Benchmark for GUI Automation from Instructional Videos",
           "description": "(Jun. 2024)",
           "children": [],
@@ -662,27 +683,6 @@
               "llm-agent",
               "video-language"
             ]
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
-          "title": "MMInA: Benchmarking Multihop Multimodal Internet Agents",
-          "description": "(Apr. 2024)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "[ACL2025 Findings] Benchmarking Multihop Multimodal Internet Agents",
-            "homepage": "https://arxiv.org/abs/2404.09992",
-            "id": 787462779,
-            "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2025-02-27T14:15:54Z",
-            "open_issues": 1,
-            "owner": "shulin16",
-            "repo": "MMInA",
-            "stars": 54,
-            "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
         },
@@ -809,27 +809,6 @@
         },
         {
           "node_type": "item",
-          "title": "Benchmarking Mobile Device Control Agents across Diverse Configurations",
-          "description": "(Apr. 2024, ICLR 2024)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Benchmarking Mobile Device Control Agents across Diverse Configurations (ICLR 2024 workshop GenAI4DM spotlight presentation; CoLLAs 2025)",
-            "homepage": null,
-            "id": 790019000,
-            "language": "Jupyter Notebook",
-            "license": "Apache-2.0",
-            "last_commit": "2025-07-21T05:01:19Z",
-            "open_issues": 1,
-            "owner": "jylee425",
-            "repo": "b-moca",
-            "stars": 33,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
           "title": "AMEX: Android Multi-annotation Expo Dataset for Mobile GUI Agents",
           "description": "YuxiangChai/AMEX-codebase",
           "children": [],
@@ -844,6 +823,27 @@
             "open_issues": 3,
             "owner": "YuxiangChai",
             "repo": "AMEX-codebase",
+            "stars": 34,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Benchmarking Mobile Device Control Agents across Diverse Configurations",
+          "description": "(Apr. 2024, ICLR 2024)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Benchmarking Mobile Device Control Agents across Diverse Configurations (ICLR 2024 workshop GenAI4DM spotlight presentation; CoLLAs 2025)",
+            "homepage": null,
+            "id": 790019000,
+            "language": "Jupyter Notebook",
+            "license": "Apache-2.0",
+            "last_commit": "2025-07-21T05:01:19Z",
+            "open_issues": 1,
+            "owner": "jylee425",
+            "repo": "b-moca",
             "stars": 33,
             "topics": []
           },
@@ -998,13 +998,13 @@
             "description": "Agent S: the state-of-the-art open source computer use agents",
             "homepage": "https://www.simular.ai",
             "id": 870189331,
-            "language": "Python",
+            "language": "Swift",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T18:02:14Z",
-            "open_issues": 84,
+            "last_commit": "2027-01-01T03:37:34Z",
+            "open_issues": 104,
             "owner": "simular-ai",
             "repo": "Agent-S",
-            "stars": 13096,
+            "stars": 13400,
             "topics": [
               "agent-computer-interface",
               "ai-agents",
@@ -1036,10 +1036,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-30T21:40:57Z",
-            "open_issues": 100,
+            "open_issues": 113,
             "owner": "microsoft",
             "repo": "UFO",
-            "stars": 10256,
+            "stars": 10279,
             "topics": [
               "agent",
               "automation",
@@ -1063,11 +1063,11 @@
             "id": 748674684,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-03T05:27:08Z",
+            "last_commit": "2026-12-14T08:16:33Z",
             "open_issues": 198,
             "owner": "X-PLUG",
             "repo": "MobileAgent",
-            "stars": 9423,
+            "stars": 9474,
             "topics": [
               "agent",
               "android",
@@ -1101,7 +1101,7 @@
             "open_issues": 8,
             "owner": "apple-aiml-research",
             "repo": "ml-ferret",
-            "stars": 8649,
+            "stars": 8653,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1119,10 +1119,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2025-07-04T10:06:45Z",
-            "open_issues": 57,
+            "open_issues": 59,
             "owner": "InternLM",
             "repo": "MindSearch",
-            "stars": 6951,
+            "stars": 6942,
             "topics": [
               "ai-search-engine",
               "gpt",
@@ -1154,7 +1154,7 @@
             "open_issues": 103,
             "owner": "TencentQQGYLab",
             "repo": "AppAgent",
-            "stars": 6929,
+            "stars": 6938,
             "topics": [
               "agent",
               "chatgpt",
@@ -1182,7 +1182,7 @@
             "open_issues": 69,
             "owner": "zai-org",
             "repo": "CogVLM",
-            "stars": 6741,
+            "stars": 6734,
             "topics": [
               "cross-modality",
               "language-model",
@@ -1209,7 +1209,7 @@
             "open_issues": 16,
             "owner": "xlang-ai",
             "repo": "OpenAgents",
-            "stars": 4870,
+            "stars": 4869,
             "topics": [
               "agent",
               "assistant-chat-bots",
@@ -1243,7 +1243,7 @@
             "open_issues": 26,
             "owner": "BAAI-Agents",
             "repo": "Cradle",
-            "stars": 2609,
+            "stars": 2621,
             "topics": [
               "ai",
               "ai-agent",
@@ -1279,10 +1279,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-04-24T07:16:50Z",
-            "open_issues": 19,
+            "open_issues": 18,
             "owner": "showlab",
             "repo": "ShowUI",
-            "stars": 1934,
+            "stars": 1941,
             "topics": [
               "agent",
               "computer-use",
@@ -1309,7 +1309,7 @@
             "open_issues": 21,
             "owner": "OS-Copilot",
             "repo": "OS-Copilot",
-            "stars": 1802,
+            "stars": 1800,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1330,7 +1330,7 @@
             "open_issues": 0,
             "owner": "OpenBMB",
             "repo": "AgentCPM-GUI",
-            "stars": 1438,
+            "stars": 1445,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1347,11 +1347,11 @@
             "id": 779019589,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-05-04T07:51:00Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-12T10:32:51Z",
+            "open_issues": 25,
             "owner": "EmergenceAI",
             "repo": "Agent-E",
-            "stars": 1258,
+            "stars": 1260,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1396,10 +1396,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2024-03-04T03:36:39Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "MinorJerry",
             "repo": "WebVoyager",
-            "stars": 1129,
+            "stars": 1132,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1462,7 +1462,7 @@
             "open_issues": 15,
             "owner": "OSU-NLP-Group",
             "repo": "SeeAct",
-            "stars": 852,
+            "stars": 851,
             "topics": [
               "agent"
             ]
@@ -1485,7 +1485,7 @@
             "open_issues": 20,
             "owner": "OpenBMB",
             "repo": "IoA",
-            "stars": 839,
+            "stars": 842,
             "topics": [
               "agent",
               "ai",
@@ -1512,7 +1512,7 @@
             "open_issues": 21,
             "owner": "niuzaisheng",
             "repo": "ScreenAgent",
-            "stars": 615,
+            "stars": 613,
             "topics": [
               "agent",
               "ai",
@@ -1559,7 +1559,7 @@
             "open_issues": 4,
             "owner": "zorazrw",
             "repo": "agent-workflow-memory",
-            "stars": 489,
+            "stars": 495,
             "topics": [
               "agent",
               "generalization",
@@ -1584,7 +1584,7 @@
             "open_issues": 21,
             "owner": "OS-Copilot",
             "repo": "OS-Atlas",
-            "stars": 462,
+            "stars": 464,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1612,27 +1612,6 @@
         },
         {
           "node_type": "item",
-          "title": "DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning",
-          "description": "(Jun. 2024)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Official repo for paper DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning.",
-            "homepage": null,
-            "id": 817660183,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2025-02-22T06:07:42Z",
-            "open_issues": 5,
-            "owner": "DigiRL-agent",
-            "repo": "digirl",
-            "stars": 397,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
           "title": "Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction",
           "description": "(Dec. 2024)",
           "children": [],
@@ -1647,7 +1626,28 @@
             "open_issues": 25,
             "owner": "xlang-ai",
             "repo": "aguvis",
-            "stars": 394,
+            "stars": 397,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
+          "title": "DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning",
+          "description": "(Jun. 2024)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official repo for paper DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning.",
+            "homepage": null,
+            "id": 817660183,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2025-02-22T06:07:42Z",
+            "open_issues": 5,
+            "owner": "DigiRL-agent",
+            "repo": "digirl",
+            "stars": 396,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1668,7 +1668,7 @@
             "open_issues": 7,
             "owner": "OSU-NLP-Group",
             "repo": "UGround",
-            "stars": 322,
+            "stars": 323,
             "topics": [
               "artificial-intelligence",
               "gui-agents",
@@ -1714,7 +1714,7 @@
             "open_issues": 13,
             "owner": "bz-lab",
             "repo": "AUITestAgent",
-            "stars": 304,
+            "stars": 306,
             "topics": [
               "agent",
               "automation",
@@ -1747,7 +1747,7 @@
             "open_issues": 17,
             "owner": "THUDM",
             "repo": "VisualAgentBench",
-            "stars": 279,
+            "stars": 278,
             "topics": [
               "gpt",
               "llm-agent",
@@ -1870,7 +1870,7 @@
             "open_issues": 3,
             "owner": "showlab",
             "repo": "WorldGUI",
-            "stars": 128,
+            "stars": 129,
             "topics": [
               "agents",
               "gui-agent",
@@ -1896,7 +1896,7 @@
             "open_issues": 1,
             "owner": "TongUI-agent",
             "repo": "TongUI-agent",
-            "stars": 119,
+            "stars": 118,
             "topics": [
               "agent",
               "computer-use",
@@ -1926,7 +1926,7 @@
             "open_issues": 5,
             "owner": "IMNearth",
             "repo": "CoAT",
-            "stars": 104,
+            "stars": 103,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -1968,7 +1968,7 @@
             "open_issues": 1,
             "owner": "ltzheng",
             "repo": "Synapse",
-            "stars": 72,
+            "stars": 71,
             "topics": [
               "ai-agents",
               "language-model"
@@ -2016,7 +2016,7 @@
             "open_issues": 1,
             "owner": "SALT-NLP",
             "repo": "PopupAttack",
-            "stars": 53,
+            "stars": 55,
             "topics": [
               "attack",
               "claude-3-5-sonnet",
@@ -2148,10 +2148,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-09-16T01:48:57Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "PhoneLLM",
             "repo": "Awesome-LLM-Powered-Phone-GUI-Agents",
-            "stars": 186,
+            "stars": 187,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2169,28 +2169,37 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+            "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
             "homepage": "https://agpt.co",
             "id": 614765452,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T18:24:02Z",
-            "open_issues": 835,
+            "last_commit": "2027-01-02T01:14:05Z",
+            "open_issues": 791,
             "owner": "Significant-Gravitas",
             "repo": "AutoGPT",
-            "stars": 188252,
+            "stars": 188879,
             "topics": [
               "agentic-ai",
+              "agentic-workflow",
               "agents",
               "ai",
+              "ai-agent-builder",
+              "ai-agents",
               "artificial-intelligence",
+              "automation",
               "autonomous-agents",
               "claude",
               "gpt",
-              "llama-api",
               "llm",
+              "mcp",
+              "mcp-client",
+              "n8n-alternative",
+              "no-code",
               "openai",
-              "python"
+              "python",
+              "self-hosted",
+              "workflow-automation"
             ]
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2202,16 +2211,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
-            "homepage": "http://openinterpreter.com/",
+            "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
+            "homepage": "https://www.openinterpreter.com/",
             "id": 666299222,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T14:17:31Z",
-            "open_issues": 32,
+            "last_commit": "2027-01-01T19:13:29Z",
+            "open_issues": 61,
             "owner": "openinterpreter",
             "repo": "openinterpreter",
-            "stars": 69018,
+            "stars": 69186,
             "topics": [
               "acp",
               "coding-agent",
@@ -2237,10 +2246,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-05T06:10:43Z",
-            "open_issues": 90,
+            "open_issues": 79,
             "owner": "wandb",
             "repo": "openui",
-            "stars": 22783,
+            "stars": 23129,
             "topics": [
               "ai",
               "generative-ai",
@@ -2266,7 +2275,7 @@
             "open_issues": 585,
             "owner": "asweigart",
             "repo": "pyautogui",
-            "stars": 12777,
+            "stars": 12802,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2283,11 +2292,11 @@
             "id": 748674684,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-03T05:27:08Z",
+            "last_commit": "2026-12-14T08:16:33Z",
             "open_issues": 198,
             "owner": "X-PLUG",
             "repo": "MobileAgent",
-            "stars": 9423,
+            "stars": 9474,
             "topics": [
               "agent",
               "android",
@@ -2318,10 +2327,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-06-18T14:55:50Z",
-            "open_issues": 38,
+            "open_issues": 41,
             "owner": "Upsonic",
             "repo": "Upsonic",
-            "stars": 7971,
+            "stars": 7985,
             "topics": [
               "agent",
               "agent-framework",
@@ -2358,7 +2367,7 @@
             "open_issues": 108,
             "owner": "lavague-ai",
             "repo": "LaVague",
-            "stars": 6402,
+            "stars": 6405,
             "topics": [
               "ai",
               "browser",
@@ -2383,10 +2392,10 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2024-05-01T19:50:22Z",
-            "open_issues": 43,
+            "open_issues": 44,
             "owner": "nut-tree",
             "repo": "nut.js",
-            "stars": 2859,
+            "stars": 2861,
             "topics": [
               "automation",
               "desktop-automation",
@@ -2417,8 +2426,46 @@
             "open_issues": 41,
             "owner": "showlab",
             "repo": "computer_use_ootb",
-            "stars": 1979,
+            "stars": 1977,
             "topics": []
+          },
+          "first_seen": "2026-08-28T07:02:29.905Z"
+        },
+        {
+          "node_type": "item",
+          "title": "OpenAdapt: AI-First Process Automation with Large Multimodal Models",
+          "description": "OpenAdaptAI/OpenAdapt",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proof receipts for auditability and provenance.",
+            "homepage": "https://openadapt.ai",
+            "id": 627024850,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-31T20:36:48Z",
+            "open_issues": 31,
+            "owner": "OpenAdaptAI",
+            "repo": "OpenAdapt",
+            "stars": 1963,
+            "topics": [
+              "agent-harness",
+              "ai-agents",
+              "browser-automation",
+              "computer-use",
+              "desktop-automation",
+              "gui-agents",
+              "healthcare-automation",
+              "human-in-the-loop",
+              "local-first",
+              "mcp",
+              "playwright",
+              "rpa",
+              "self-healing-automation",
+              "verification",
+              "workflow-automation",
+              "workflow-compiler"
+            ]
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
         },
@@ -2438,50 +2485,8 @@
             "open_issues": 10,
             "owner": "nat",
             "repo": "natbot",
-            "stars": 1928,
+            "stars": 1927,
             "topics": []
-          },
-          "first_seen": "2026-08-28T07:02:29.905Z"
-        },
-        {
-          "node_type": "item",
-          "title": "OpenAdapt: AI-First Process Automation with Large Multimodal Models",
-          "description": "OpenAdaptAI/OpenAdapt",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Compile, verify, and self-heal any GUI workflow or AI agent. 0% silent errors, Ed25519 receipts, 1,000x cheaper & 5x faster once compiled.",
-            "homepage": "https://openadapt.ai",
-            "id": 627024850,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-12-02T05:05:14Z",
-            "open_issues": 54,
-            "owner": "OpenAdaptAI",
-            "repo": "OpenAdapt",
-            "stars": 1910,
-            "topics": [
-              "agent-harness",
-              "ai-agents",
-              "browser-automation",
-              "claude-code",
-              "codex",
-              "computer-use",
-              "desktop-automation",
-              "deterministic-replay",
-              "ed25519",
-              "gui-agents",
-              "healthcare-automation",
-              "human-in-the-loop",
-              "local-first",
-              "mcp",
-              "playwright",
-              "rpa",
-              "self-healing-automation",
-              "verification",
-              "workflow-automation",
-              "workflow-compiler"
-            ]
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
         },
@@ -2522,7 +2527,7 @@
             "open_issues": 7,
             "owner": "ddupont808",
             "repo": "GPT-4V-Act",
-            "stars": 1056,
+            "stars": 1053,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2543,7 +2548,7 @@
             "open_issues": 29,
             "owner": "agentsea",
             "repo": "surfkit",
-            "stars": 196,
+            "stars": 197,
             "topics": [
               "agents",
               "llm",
@@ -2666,10 +2671,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2025-10-05T22:44:57Z",
-            "open_issues": 6,
+            "open_issues": 9,
             "owner": "OSU-NLP-Group",
             "repo": "WebDreamer",
-            "stars": 107,
+            "stars": 110,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2756,10 +2761,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-04-30T03:42:08Z",
-            "open_issues": 72,
+            "open_issues": 74,
             "owner": "hyp1231",
             "repo": "awesome-llm-powered-agent",
-            "stars": 2258,
+            "stars": 2261,
             "topics": [
               "awesome-list",
               "chatgpt",
@@ -2793,11 +2798,11 @@
             "id": 880854580,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-26T01:21:23Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-28T21:55:50Z",
+            "open_issues": 3,
             "owner": "OSU-NLP-Group",
             "repo": "GUI-Agents-Paper-List",
-            "stars": 935,
+            "stars": 948,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2815,10 +2820,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-06-17T08:12:17Z",
-            "open_issues": 10,
+            "open_issues": 12,
             "owner": "opendilab",
             "repo": "awesome-ui-agents",
-            "stars": 323,
+            "stars": 328,
             "topics": []
           },
           "first_seen": "2026-08-28T07:02:29.905Z"
@@ -2836,7 +2841,7 @@
             "language": null,
             "license": null,
             "last_commit": "2024-04-25T08:45:49Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "chenzixuan99",
             "repo": "Awesome-LLM-based-Web-Agent-and-Tools",
             "stars": 14,
@@ -2870,7 +2875,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:24:52.044Z",
+    "last_updated": "2027-01-02T03:39:04.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents.",
@@ -2879,10 +2884,10 @@
       "language": null,
       "license": null,
       "last_commit": "2025-08-17T15:58:09Z",
-      "open_issues": 23,
+      "open_issues": 33,
       "owner": "showlab",
       "repo": "Awesome-GUI-Agent",
-      "stars": 1223,
+      "stars": 1228,
       "topics": [
         "ai-assistant",
         "awesome",
